@@ -1,0 +1,5 @@
+# Heavier, optional components (each module degrades gracefully without them)
+transformers>=4.40      # XLM-RoBERTa NER, Whisper speech-to-text (Phase 3)
+torch>=2.2              # anomaly-detection autoencoder + transformers backend (Phase 3)
+neo4j>=5.19             # push entity graph to Neo4j (Phase 4)
+anthropic>=0.40         # LLM backend for RAG summaries (Phase 5)
